@@ -1,0 +1,673 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Nalla Sai Kiran — Full Stack Developer portfolio. Projects, experience, and contact." />
+  <title>Nalla Sai Kiran | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- NAV -->
+  <header class="header" id="site-header">
+    <nav class="nav container">
+      <a class="brand" href="#home" aria-label="Go to top">
+        <span class="brand__logo">&lt;NSK /&gt;</span>
+        <span class="brand__name">Nalla Sai Kiran</span>
+        <span class="brand__pipe">|</span>
+        <span class="brand__role">Full Stack Developer</span>
+      </a>
+
+      <button class="nav__toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <div class="nav__menu" id="nav-menu">
+        <ul class="nav__list">
+          <li><a class="nav__link active" href="#about">About</a></li>
+          <li><a class="nav__link" href="#work">Work</a></li>
+          <li><a class="nav__link" href="#experience">Experience</a></li>
+          <li><a class="nav__link" href="#contact">Contact</a></li>
+        </ul>
+        <a class="nav__btn" href="https://www.linkedin.com/in/n-sai-kiran1/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="hero__bg" aria-hidden="true">
+        <div class="hero__stars" id="hero-stars"></div>
+        <div class="hero__glow hero__glow--a"></div>
+        <div class="hero__glow hero__glow--b"></div>
+      </div>
+
+      <div class="container hero__inner">
+        <div class="hero__left">
+          <div class="hero__accent">
+            <span class="hero__dot"></span>
+            <span class="hero__line"></span>
+          </div>
+          <div class="hero__copy">
+            <p class="hero__hi reveal">Hi, I'm <span class="text-purple">Sai Kiran</span></p>
+            <h1 class="hero__title reveal">
+              <span class="hero__title-main">Full Stack</span>
+              <span class="hero__title-main">Developer<span class="text-purple">.</span></span>
+            </h1>
+            <p class="hero__sub reveal">
+              I develop reliable web applications, from
+              <span class="text-white">clean user interfaces</span> to
+              <span class="text-white">robust backend systems</span>.
+            </p>
+            <div class="hero__cta reveal">
+              <a class="btn-primary" href="#work">See my work</a>
+              <a class="btn-secondary" href="#contact">Contact me</a>
+            </div>
+            <div class="hero__socials reveal">
+              <a class="social-icon" href="https://github.com/N-Sai-kiran-nsk" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+              <a class="social-icon" href="https://www.linkedin.com/in/n-sai-kiran1/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6ZM2 9h4v12H2zM4 6a2 2 0 1 0 0-4 2 2 0 0 0 0 4Z" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+              <a class="social-icon" href="mailto:nsaikrn123@gmail.com" aria-label="Email">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 6h16v12H4V6Zm0 0 8 7 8-7" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__right reveal">
+          <div class="hero-visual">
+            <div class="hero-visual__orbit hero-visual__orbit--1"></div>
+            <div class="hero-visual__orbit hero-visual__orbit--2"></div>
+            <div class="hero-visual__orbit hero-visual__orbit--3"></div>
+            <div class="hero-visual__core">
+              <div class="hero-visual__core-inner">
+                <span class="hero-visual__monogram">NSK</span>
+                <span class="hero-visual__tag">Developer</span>
+              </div>
+            </div>
+            <div class="floating-card floating-card--a">
+              <span class="floating-card__icon">&lt;/&gt;</span>
+              <span class="floating-card__text">Angular + Django</span>
+            </div>
+            <div class="floating-card floating-card--b">
+              <span class="floating-card__icon">{ }</span>
+              <span class="floating-card__text">REST APIs</span>
+            </div>
+            <div class="floating-card floating-card--c">
+              <span class="floating-card__dot"></span>
+              <span class="floating-card__text">Open to work</span>
+            </div>
+            <!-- decorative code window -->
+            <div class="code-window">
+              <div class="code-window__bar">
+                <span></span><span></span><span></span>
+                <p class="code-window__title">portfolio.ts</p>
+              </div>
+              <div class="code-window__body">
+                <pre><code><span class="tok-k">const</span> <span class="tok-v">developer</span> = {
+  <span class="tok-p">name</span>: <span class="tok-s">"Nalla Sai Kiran"</span>,
+  <span class="tok-p">role</span>: <span class="tok-s">"Full Stack Developer"</span>,
+  <span class="tok-p">skills</span>: [<span class="tok-s">"Angular"</span>, <span class="tok-s">"Django"</span>],
+  <span class="tok-p">hardWorker</span>: <span class="tok-b">true</span>,
+};</code></pre>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <a class="scroll-indicator" href="#about" aria-label="Scroll down">
+        <div class="scroll-indicator__mouse">
+          <div class="scroll-indicator__wheel"></div>
+        </div>
+      </a>
+    </section>
+    <!-- ABOUT / INTRO -->
+    <section class="section section--about" id="about">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="section-kicker">Introduction</p>
+          <h2 class="section-title">Overview<span class="text-purple">.</span></h2>
+        </div>
+
+        <p class="about__lead reveal">
+          I'm a Computer Science undergraduate and aspiring Full Stack Developer with hands-on internship
+          experience in building web applications using <span class="text-white">Angular, Django, and PostgreSQL</span>.
+          I enjoy turning ideas into reliable, user-friendly products and I'm a quick learner who loves
+          building real-world solutions. I'm looking for an opportunity to contribute, grow, and work on
+          meaningful projects with a great team.
+        </p>
+
+        <div class="service-cards">
+          <article class="service-card reveal">
+            <div class="service-card__inner">
+              <div class="service-card__icon">
+                <svg width="34" height="34" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2 3 7l9 5 9-5-9-5Z" stroke="#915EFF" stroke-width="1.6" stroke-linejoin="round"/><path d="m3 17 9 5 9-5M3 12l9 5 9-5" stroke="#915EFF" stroke-width="1.6" stroke-linejoin="round"/></svg>
+              </div>
+              <h3 class="service-card__title">Full Stack<br/>Developer</h3>
+            </div>
+          </article>
+          <article class="service-card reveal">
+            <div class="service-card__inner">
+              <div class="service-card__icon">
+                <svg width="34" height="34" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 5h16v11H4V5Z" stroke="#915EFF" stroke-width="1.6" stroke-linejoin="round"/><path d="M8 19h8" stroke="#915EFF" stroke-width="1.6" stroke-linecap="round"/></svg>
+              </div>
+              <h3 class="service-card__title">Frontend<br/>Angular</h3>
+            </div>
+          </article>
+          <article class="service-card reveal">
+            <div class="service-card__inner">
+              <div class="service-card__icon">
+                <svg width="34" height="34" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 7h10v10H7V7Z" stroke="#915EFF" stroke-width="1.6"/><path d="M4 4h4M16 4h4M4 20h4M16 20h4M4 8v2M4 14v2M20 8v2M20 14v2" stroke="#915EFF" stroke-width="1.6" stroke-linecap="round"/></svg>
+              </div>
+              <h3 class="service-card__title">Backend<br/>Django</h3>
+            </div>
+          </article>
+          <article class="service-card reveal">
+            <div class="service-card__inner">
+              <div class="service-card__icon">
+                <svg width="34" height="34" viewBox="0 0 24 24" fill="none" aria-hidden="true"><ellipse cx="12" cy="6" rx="7" ry="2.5" stroke="#915EFF" stroke-width="1.6"/><path d="M5 6v6c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5V6" stroke="#915EFF" stroke-width="1.6"/><path d="M5 12v6c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5v-6" stroke="#915EFF" stroke-width="1.6"/></svg>
+              </div>
+              <h3 class="service-card__title">Database<br/>PostgreSQL</h3>
+            </div>
+          </article>
+        </div>
+
+        <div class="about__details reveal">
+          <div class="about__detail">
+            <span class="about__detail-label">Name</span>
+            <span class="about__detail-value">Nalla Sai Kiran</span>
+          </div>
+          <div class="about__detail">
+            <span class="about__detail-label">Location</span>
+            <span class="about__detail-value">Puttaparthy, Andhra Pradesh</span>
+          </div>
+          <div class="about__detail">
+            <span class="about__detail-label">Email</span>
+            <a class="about__detail-value about__detail-link" href="mailto:nsaikrn123@gmail.com">nsaikrn123@gmail.com</a>
+          </div>
+          <div class="about__detail">
+            <span class="about__detail-label">Phone</span>
+            <a class="about__detail-value about__detail-link" href="tel:+919182677092">+91 9182677092</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WORK / PROJECTS -->
+    <section class="section section--work" id="work">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="section-kicker">My work</p>
+          <h2 class="section-title">Projects<span class="text-purple">.</span></h2>
+        </div>
+        <p class="section-lead reveal">
+          These projects showcase my hands-on experience from my GitHub. They reflect my ability to build
+          full stack applications, solve real problems, and learn by shipping.
+        </p>
+
+        <div class="projects-grid">
+          <!-- TrustVault -->
+          <article class="project-card reveal">
+            <a class="project-card__image-link" href="https://github.com/N-Sai-kiran-nsk/TrustVault" target="_blank" rel="noopener noreferrer" aria-label="Open TrustVault on GitHub">
+              <div class="project-card__image">
+                <div class="project-card__image-inner project-card__image-inner--trust">
+                  <div class="project-mock">
+                    <div class="project-mock__top">
+                      <span></span><span></span><span></span>
+                      <p class="project-mock__url">trustvault.app</p>
+                    </div>
+                    <div class="project-mock__content project-mock__content--trust">
+                      <div class="trust-lock">
+                        <div class="trust-lock__ring"></div>
+                        <div class="trust-lock__body">
+                          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 10V7a5 5 0 0 1 10 0v3" stroke="#c4a8ff" stroke-width="1.7" stroke-linecap="round"/><rect x="5" y="10" width="14" height="10" rx="2.2" stroke="#c4a8ff" stroke-width="1.7"/><circle cx="12" cy="15" r="1.2" fill="#c4a8ff"/></svg>
+                        </div>
+                      </div>
+                      <div class="trust-lines">
+                        <div class="pm-heading" style="width:70%"></div>
+                        <div class="pm-sub" style="width:50%"></div>
+                        <div class="trust-file"><span class="trust-file__dot"></span><span class="trust-file__line"></span></div>
+                        <div class="trust-file"><span class="trust-file__dot"></span><span class="trust-file__line"></span></div>
+                        <div class="trust-file"><span class="trust-file__dot"></span><span class="trust-file__line"></span></div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <span class="project-card__source" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.59 2 12.253c0 4.515 2.865 8.342 6.839 9.693.5.095.682-.221.682-.492 0-.242-.009-.885-.014-1.737-2.782.62-3.369-1.37-3.369-1.37-.455-1.185-1.11-1.5-1.11-1.5-.908-.637.069-.624.069-.624 1.003.073 1.531 1.056 1.531 1.056.892 1.566 2.341 1.114 2.91.852.091-.662.35-1.114.636-1.37-2.22-.259-4.555-1.139-4.555-5.07 0-1.12.39-2.036 1.03-2.754-.103-.26-.447-1.303.098-2.716 0 0 .84-.275 2.75 1.052A9.38 9.38 0 0 1 12 7.96c.85.004 1.705.118 2.504.346 1.909-1.327 2.748-1.052 2.748-1.052.546 1.413.202 2.456.1 2.716.64.718 1.028 1.634 1.028 2.754 0 3.941-2.339 4.808-4.566 5.062.359.318.679.944.679 1.902 0 1.373-.012 2.48-.012 2.816 0 .273.18.591.688.491C19.138 20.592 22 16.767 22 12.253 22 6.59 17.523 2 12 2Z"/></svg>
+                </span>
+              </div>
+            </a>
+            <div class="project-card__body">
+              <h3 class="project-card__name"><a class="project-card__name-link" href="https://github.com/N-Sai-kiran-nsk/TrustVault" target="_blank" rel="noopener noreferrer">TrustVault</a></h3>
+              <p class="project-card__desc">
+                A secure document sharing platform featuring end-to-end encryption, role-based access control,
+                and safe file storage for confidential documents.
+              </p>
+              <div class="project-card__tags">
+                <span class="tag tag--blue">#python</span>
+                <span class="tag tag--green">#security</span>
+                <span class="tag tag--pink">#fullstack</span>
+              </div>
+              <div class="project-card__links">
+                <a class="project-link" href="https://trustvault-4vww.onrender.com" target="_blank" rel="noopener noreferrer">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14 21 3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  <span>Live demo</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Clean and Green -->
+          <article class="project-card reveal">
+            <a class="project-card__image-link" href="https://github.com/N-Sai-kiran-nsk/Clean-and-Green-Technology-" target="_blank" rel="noopener noreferrer" aria-label="Open Clean and Green Technology project on GitHub">
+              <div class="project-card__image">
+                <div class="project-card__image-inner project-card__image-inner--civic">
+                  <div class="project-mock">
+                    <div class="project-mock__top">
+                      <span></span><span></span><span></span>
+                      <p class="project-mock__url">civic-reporting</p>
+                    </div>
+                    <div class="project-mock__content">
+                      <div class="project-mock__sidebar">
+                        <div class="pm-icon active"></div>
+                        <div class="pm-icon"></div>
+                        <div class="pm-icon"></div>
+                        <div class="pm-icon"></div>
+                      </div>
+                      <div class="project-mock__main">
+                        <div class="pm-heading"></div>
+                        <div class="pm-sub"></div>
+                        <div class="pm-row">
+                          <div class="pm-card">
+                            <div class="pm-card-bar pm-card-bar--red"></div>
+                            <div class="pm-card-line"></div>
+                            <div class="pm-card-line short"></div>
+                          </div>
+                          <div class="pm-card">
+                            <div class="pm-card-bar pm-card-bar--yellow"></div>
+                            <div class="pm-card-line"></div>
+                            <div class="pm-card-line short"></div>
+                          </div>
+                        </div>
+                        <div class="pm-row">
+                          <div class="pm-card">
+                            <div class="pm-card-bar pm-card-bar--green"></div>
+                            <div class="pm-card-line"></div>
+                            <div class="pm-card-line short"></div>
+                          </div>
+                          <div class="pm-card pm-card--faded"></div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <span class="project-card__source" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.59 2 12.253c0 4.515 2.865 8.342 6.839 9.693.5.095.682-.221.682-.492 0-.242-.009-.885-.014-1.737-2.782.62-3.369-1.37-3.369-1.37-.455-1.185-1.11-1.5-1.11-1.5-.908-.637.069-.624.069-.624 1.003.073 1.531 1.056 1.531 1.056.892 1.566 2.341 1.114 2.91.852.091-.662.35-1.114.636-1.37-2.22-.259-4.555-1.139-4.555-5.07 0-1.12.39-2.036 1.03-2.754-.103-.26-.447-1.303.098-2.716 0 0 .84-.275 2.75 1.052A9.38 9.38 0 0 1 12 7.96c.85.004 1.705.118 2.504.346 1.909-1.327 2.748-1.052 2.748-1.052.546 1.413.202 2.456.1 2.716.64.718 1.028 1.634 1.028 2.754 0 3.941-2.339 4.808-4.566 5.062.359.318.679.944.679 1.902 0 1.373-.012 2.48-.012 2.816 0 .273.18.591.688.491C19.138 20.592 22 16.767 22 12.253 22 6.59 17.523 2 12 2Z"/></svg>
+                </span>
+              </div>
+            </a>
+            <div class="project-card__body">
+              <h3 class="project-card__name"><a class="project-card__name-link" href="https://github.com/N-Sai-kiran-nsk/Clean-and-Green-Technology-" target="_blank" rel="noopener noreferrer">Clean &amp; Green Technology</a></h3>
+              <p class="project-card__desc">
+                A crowdsourced civic issue reporting and resolution system for reporting garbage, drainage, pollution,
+                and streetlight issues with tracking, routing, and admin monitoring.
+              </p>
+              <div class="project-card__tags">
+                <span class="tag tag--blue">#angular</span>
+                <span class="tag tag--green">#django</span>
+                <span class="tag tag--pink">#postgresql</span>
+              </div>
+              <div class="project-card__links">
+                <a class="project-link" href="https://clean-and-green-technology-ihpr.onrender.com" target="_blank" rel="noopener noreferrer">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14 21 3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  <span>Live demo</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- HMS -->
+          <article class="project-card reveal">
+            <a class="project-card__image-link" href="https://github.com/N-Sai-kiran-nsk/HMS" target="_blank" rel="noopener noreferrer" aria-label="Open HMS project on GitHub">
+              <div class="project-card__image">
+                <div class="project-card__image-inner project-card__image-inner--hms">
+                  <div class="project-mock">
+                    <div class="project-mock__top">
+                      <span></span><span></span><span></span>
+                      <p class="project-mock__url">hms-dashboard</p>
+                    </div>
+                    <div class="project-mock__content project-mock__content--hms">
+                      <div class="hms-panel">
+                        <div class="hms-panel__header"></div>
+                        <div class="hms-panel__row"><span class="hms-avatar"></span><span class="hms-line"></span></div>
+                        <div class="hms-panel__row"><span class="hms-avatar"></span><span class="hms-line"></span></div>
+                        <div class="hms-panel__row"><span class="hms-avatar"></span><span class="hms-line"></span></div>
+                      </div>
+                      <div class="hms-side">
+                        <div class="hms-stat"><span class="hms-stat__num">+</span></div>
+                        <div class="hms-mini"></div>
+                        <div class="hms-mini"></div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <span class="project-card__source" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.59 2 12.253c0 4.515 2.865 8.342 6.839 9.693.5.095.682-.221.682-.492 0-.242-.009-.885-.014-1.737-2.782.62-3.369-1.37-3.369-1.37-.455-1.185-1.11-1.5-1.11-1.5-.908-.637.069-.624.069-.624 1.003.073 1.531 1.056 1.531 1.056.892 1.566 2.341 1.114 2.91.852.091-.662.35-1.114.636-1.37-2.22-.259-4.555-1.139-4.555-5.07 0-1.12.39-2.036 1.03-2.754-.103-.26-.447-1.303.098-2.716 0 0 .84-.275 2.75 1.052A9.38 9.38 0 0 1 12 7.96c.85.004 1.705.118 2.504.346 1.909-1.327 2.748-1.052 2.748-1.052.546 1.413.202 2.456.1 2.716.64.718 1.028 1.634 1.028 2.754 0 3.941-2.339 4.808-4.566 5.062.359.318.679.944.679 1.902 0 1.373-.012 2.48-.012 2.816 0 .273.18.591.688.491C19.138 20.592 22 16.767 22 12.253 22 6.59 17.523 2 12 2Z"/></svg>
+                </span>
+              </div>
+            </a>
+            <div class="project-card__body">
+              <h3 class="project-card__name"><a class="project-card__name-link" href="https://github.com/N-Sai-kiran-nsk/HMS" target="_blank" rel="noopener noreferrer">HMS (Hospital Management System)</a></h3>
+              <p class="project-card__desc">
+                A hospital management system project focused on organizing and managing core workflows digitally,
+                built as a practical hands-on application.
+              </p>
+              <div class="project-card__tags">
+                <span class="tag tag--blue">#javascript</span>
+                <span class="tag tag--green">#webapp</span>
+                <span class="tag tag--pink">#management</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Chatbot -->
+          <article class="project-card reveal">
+            <a class="project-card__image-link" href="https://github.com/N-Sai-kiran-nsk/chatbot" target="_blank" rel="noopener noreferrer" aria-label="Open chatbot project on GitHub">
+              <div class="project-card__image">
+                <div class="project-card__image-inner project-card__image-inner--chat">
+                  <div class="project-mock">
+                    <div class="project-mock__top">
+                      <span></span><span></span><span></span>
+                      <p class="project-mock__url">college-chatbot</p>
+                    </div>
+                    <div class="project-mock__content project-mock__content--chat">
+                      <div class="chat-bubble chat-bubble--bot">Hi! How can I help you?</div>
+                      <div class="chat-bubble chat-bubble--user">Tell me about admissions</div>
+                      <div class="chat-bubble chat-bubble--bot">Sure - here are the details...</div>
+                      <div class="chat-input"><span></span></div>
+                    </div>
+                  </div>
+                </div>
+                <span class="project-card__source" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.59 2 12.253c0 4.515 2.865 8.342 6.839 9.693.5.095.682-.221.682-.492 0-.242-.009-.885-.014-1.737-2.782.62-3.369-1.37-3.369-1.37-.455-1.185-1.11-1.5-1.11-1.5-.908-.637.069-.624.069-.624 1.003.073 1.531 1.056 1.531 1.056.892 1.566 2.341 1.114 2.91.852.091-.662.35-1.114.636-1.37-2.22-.259-4.555-1.139-4.555-5.07 0-1.12.39-2.036 1.03-2.754-.103-.26-.447-1.303.098-2.716 0 0 .84-.275 2.75 1.052A9.38 9.38 0 0 1 12 7.96c.85.004 1.705.118 2.504.346 1.909-1.327 2.748-1.052 2.748-1.052.546 1.413.202 2.456.1 2.716.64.718 1.028 1.634 1.028 2.754 0 3.941-2.339 4.808-4.566 5.062.359.318.679.944.679 1.902 0 1.373-.012 2.48-.012 2.816 0 .273.18.591.688.491C19.138 20.592 22 16.767 22 12.253 22 6.59 17.523 2 12 2Z"/></svg>
+                </span>
+              </div>
+            </a>
+            <div class="project-card__body">
+              <h3 class="project-card__name"><a class="project-card__name-link" href="https://github.com/N-Sai-kiran-nsk/chatbot" target="_blank" rel="noopener noreferrer">College Enquiry Chatbot</a></h3>
+              <p class="project-card__desc">
+                A simple chatbot built to answer common college-related queries, making information easier to access
+                through a conversational interface.
+              </p>
+              <div class="project-card__tags">
+                <span class="tag tag--blue">#html</span>
+                <span class="tag tag--green">#chatbot</span>
+                <span class="tag tag--pink">#web</span>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- More projects from GitHub -->
+        <div class="more-work reveal">
+          <h3 class="more-work__title">More on GitHub</h3>
+          <div class="more-work__grid">
+            <a class="mini-project" href="https://github.com/N-Sai-kiran-nsk/Library-Management-System" target="_blank" rel="noopener noreferrer">
+              <div class="mini-project__top">
+                <svg class="mini-project__icon" width="28" height="28" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 7.5A1.5 1.5 0 0 1 4.5 6h4l2 2H19.5A1.5 1.5 0 0 1 21 9.5v8a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 17.5v-10Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                <svg class="mini-project__arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+              <h4 class="mini-project__name">Library Management System</h4>
+              <p class="mini-project__desc">A JavaScript-based system for managing library records and operations.</p>
+              <span class="mini-project__meta">JavaScript</span>
+            </a>
+            <a class="mini-project" href="https://github.com/N-Sai-kiran-nsk/pay-role-management" target="_blank" rel="noopener noreferrer">
+              <div class="mini-project__top">
+                <svg class="mini-project__icon" width="28" height="28" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 7.5A1.5 1.5 0 0 1 4.5 6h4l2 2H19.5A1.5 1.5 0 0 1 21 9.5v8a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 17.5v-10Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                <svg class="mini-project__arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+              <h4 class="mini-project__name">Pay Role Management</h4>
+              <p class="mini-project__desc">A payroll management project for handling employee pay-related workflows.</p>
+              <span class="mini-project__meta">JavaScript</span>
+            </a>
+            <a class="mini-project" href="https://github.com/N-Sai-kiran-nsk/portfolio-new" target="_blank" rel="noopener noreferrer">
+              <div class="mini-project__top">
+                <svg class="mini-project__icon" width="28" height="28" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 7.5A1.5 1.5 0 0 1 4.5 6h4l2 2H19.5A1.5 1.5 0 0 1 21 9.5v8a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 17.5v-10Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                <svg class="mini-project__arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+              <h4 class="mini-project__name">Portfolio (Previous)</h4>
+              <p class="mini-project__desc">An earlier portfolio iteration built while exploring web development.</p>
+              <span class="mini-project__meta">TypeScript</span>
+            </a>
+          </div>
+          <div class="more-work__cta">
+            <a class="btn-secondary" href="https://github.com/N-Sai-kiran-nsk?tab=repositories" target="_blank" rel="noopener noreferrer">View all repositories</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE / JOURNEY -->
+    <section class="section section--experience" id="experience">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="section-kicker">What I have done so far</p>
+          <h2 class="section-title">Experience<span class="text-purple">.</span></h2>
+        </div>
+
+        <div class="timeline">
+          <div class="timeline__line" aria-hidden="true"></div>
+
+          <article class="timeline__item reveal">
+            <div class="timeline__marker">
+              <div class="timeline__icon">
+                <span class="timeline__icon-text">ST</span>
+              </div>
+            </div>
+            <div class="timeline__card">
+              <div class="timeline__card-top">
+                <div>
+                  <h3 class="timeline__role">Full Stack Development Intern</h3>
+                  <p class="timeline__company">SureTrust</p>
+                </div>
+                <p class="timeline__date">Oct 2025 &ndash; May 2026</p>
+              </div>
+              <ul class="timeline__list">
+                <li>Completed a six-month Full Stack Development internship with hands-on experience in frontend, backend, database integration, and software development.</li>
+                <li>Developed web applications using Angular, Django, and PostgreSQL, implementing REST APIs, authentication, CRUD operations, and responsive user interfaces.</li>
+                <li>Worked with Git, GitHub, VS Code, Docker, deployment platforms, and modern development workflows while collaborating on real-world projects.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline__item reveal">
+            <div class="timeline__marker">
+              <div class="timeline__icon timeline__icon--edu">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m3 9 9-5 9 5-9 5-9-5Z" stroke="#fff" stroke-width="1.6" stroke-linejoin="round"/><path d="M7 11.5V15c0 .8 2.2 2 5 2s5-1.2 5-2v-3.5" stroke="#fff" stroke-width="1.6" stroke-linecap="round"/></svg>
+              </div>
+            </div>
+            <div class="timeline__card">
+              <div class="timeline__card-top">
+                <div>
+                  <h3 class="timeline__role">B.Tech in Computer Science &amp; Engineering</h3>
+                  <p class="timeline__company">Sanskrithi School of Engineering, Puttaparthy</p>
+                </div>
+                <p class="timeline__date">2023 &ndash; 2027</p>
+              </div>
+              <ul class="timeline__list">
+                <li>CGPA: 70. Building a strong foundation in OOP, DBMS, Computer Networks, and Software Engineering.</li>
+                <li>Applying classroom learning through practical projects and hands-on development.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline__item reveal">
+            <div class="timeline__marker">
+              <div class="timeline__icon timeline__icon--edu2">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3 2 8l10 5 10-5-10-5Z" stroke="#fff" stroke-width="1.6" stroke-linejoin="round"/><path d="M6 10.5V14c0 .8 2.7 2 6 2s6-1.2 6-2v-3.5" stroke="#fff" stroke-width="1.6" stroke-linecap="round"/></svg>
+              </div>
+            </div>
+            <div class="timeline__card">
+              <div class="timeline__card-top">
+                <div>
+                  <h3 class="timeline__role">Intermediate</h3>
+                  <p class="timeline__company">Mangalakara Junior College, Jagarajupalli</p>
+                </div>
+                <p class="timeline__date">2021 &ndash; 2023</p>
+              </div>
+              <ul class="timeline__list">
+                <li>Percentage: 79%.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+
+        <!-- Tech / skills strip -->
+        <div class="tech-strip reveal">
+          <p class="tech-strip__label">Technologies I've been working with</p>
+          <div class="tech-strip__items">
+            <span class="tech-pill"><span class="tech-pill__dot" style="--d:#3776AB"></span>Python</span>
+            <span class="tech-pill"><span class="tech-pill__dot" style="--d:#44B78B"></span>Django</span>
+            <span class="tech-pill"><span class="tech-pill__dot" style="--d:#DD0031"></span>Angular</span>
+            <span class="tech-pill"><span class="tech-pill__dot" style="--d:#336791"></span>PostgreSQL</span>
+            <span class="tech-pill"><span class="tech-pill__dot" style="--d:#E44D26"></span>HTML5</span>
+            <span class="tech-pill"><span class="tech-pill__dot" style="--d:#1572B6"></span>CSS3</span>
+            <span class="tech-pill"><span class="tech-pill__dot" style="--d:#F7DF1E"></span>JavaScript</span>
+            <span class="tech-pill"><span class="tech-pill__dot" style="--d:#F05032"></span>Git</span>
+            <span class="tech-pill"><span class="tech-pill__dot" style="--d:#2496ED"></span>Docker</span>
+            <span class="tech-pill"><span class="tech-pill__dot" style="--d:#00758F"></span>SQL</span>
+          </div>
+        </div>
+
+        <div class="achievements reveal">
+          <div class="achievement">
+            <span class="achievement__num">6</span>
+            <span class="achievement__label">Months of internship</span>
+          </div>
+          <div class="achievement">
+            <span class="achievement__num">9.15</span>
+            <span class="achievement__label">Internship GPA / 10</span>
+          </div>
+          <div class="achievement">
+            <span class="achievement__num">1+</span>
+            <span class="achievement__label">Real-world project</span>
+          </div>
+          <div class="achievement">
+            <span class="achievement__num">∞</span>
+            <span class="achievement__label">Curiosity to learn</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section section--contact" id="contact">
+      <div class="container contact-wrap">
+        <div class="contact-card reveal">
+          <div class="section-heading">
+            <p class="section-kicker">Get in touch</p>
+            <h2 class="section-title">Contact<span class="text-purple">.</span></h2>
+          </div>
+          <p class="contact-card__lead">
+            I'm currently looking for opportunities to start my career as a software developer.
+            Feel free to reach out — I'll get back to you as soon as I can.
+          </p>
+
+          <div class="contact-info">
+            <a class="contact-info__item" href="mailto:nsaikrn123@gmail.com">
+              <span class="contact-info__icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 6h16v12H4V6Zm0 0 8 7 8-7" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+              <span class="contact-info__text">
+                <span class="contact-info__label">Email</span>
+                <span class="contact-info__value">nsaikrn123@gmail.com</span>
+              </span>
+            </a>
+            <a class="contact-info__item" href="tel:+919182677092">
+              <span class="contact-info__icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.15 12.81 19.79 19.79 0 0 1 1.11 4.14 2 2 0 0 1 3.09 2h3a2 2 0 0 1 2 1.72c.13 1 .37 1.98.72 2.92a2 2 0 0 1-.45 2.11L7.09 10a16 16 0 0 0 6.91 6.91l1.27-1.27a2 2 0 0 1 2.11-.45c.94.35 1.92.59 2.92.72A2 2 0 0 1 22 17.92Z" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+              <span class="contact-info__text">
+                <span class="contact-info__label">Phone</span>
+                <span class="contact-info__value">+91 9182677092</span>
+              </span>
+            </a>
+            <a class="contact-info__item" href="https://www.linkedin.com/in/n-sai-kiran1/" target="_blank" rel="noopener noreferrer">
+              <span class="contact-info__icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6ZM2 9h4v12H2zM4 6a2 2 0 1 0 0-4 2 2 0 0 0 0 4Z" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+              <span class="contact-info__text">
+                <span class="contact-info__label">LinkedIn</span>
+                <span class="contact-info__value">linkedin.com/in/n-sai-kiran1</span>
+              </span>
+            </a>
+            <a class="contact-info__item" href="https://github.com/N-Sai-kiran-nsk" target="_blank" rel="noopener noreferrer">
+              <span class="contact-info__icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+              <span class="contact-info__text">
+                <span class="contact-info__label">GitHub</span>
+                <span class="contact-info__value">github.com/N-Sai-kiran-nsk</span>
+              </span>
+            </a>
+          </div>
+
+          <a class="btn-primary contact-card__btn" href="mailto:nsaikrn123@gmail.com">Say Hello</a>
+        </div>
+
+        <div class="contact-visual reveal" aria-hidden="true">
+          <div class="earth">
+            <div class="earth__glow"></div>
+            <div class="earth__ring earth__ring--1"></div>
+            <div class="earth__ring earth__ring--2"></div>
+            <div class="earth__planet">
+              <div class="earth__grid"></div>
+              <div class="earth__land earth__land--1"></div>
+              <div class="earth__land earth__land--2"></div>
+              <div class="earth__land earth__land--3"></div>
+              <div class="earth__land earth__land--4"></div>
+              <div class="earth__shine"></div>
+            </div>
+            <div class="earth__orbit-dot"></div>
+            <div class="earth__stars">
+              <span style="top:8%;left:12%"></span><span style="top:18%;left:78%"></span><span style="top:72%;left:85%"></span>
+              <span style="top:82%;left:18%"></span><span style="top:35%;left:6%"></span><span style="top:55%;left:92%"></span>
+              <span style="top:12%;left:55%"></span><span style="top:88%;left:60%"></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p class="footer__copy">&copy; <span id="footer-year"></span> Nalla Sai Kiran. Built with care.</p>
+      <div class="footer__links">
+        <a href="https://github.com/N-Sai-kiran-nsk" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <a href="https://www.linkedin.com/in/n-sai-kiran1/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6ZM2 9h4v12H2zM4 6a2 2 0 1 0 0-4 2 2 0 0 0 0 4Z" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <a href="mailto:nsaikrn123@gmail.com" aria-label="Email">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M4 6h16v12H4V6Zm0 0 8 7 8-7" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
